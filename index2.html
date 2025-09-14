@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMTVC - Brighter Minds College</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(270deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb);
+      background-size: 800% 800%;
+      animation: gradientShift 18s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientShift {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+    header h1 {
+      font-size: 2rem;
+      animation: flyIn 1.5s ease-out;
+    }
+    header p {
+      font-size: 1rem;
+      animation: flyIn 2s ease-out;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+      animation: flyIn 1s ease-out;
+      color: #222;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      background: #fff;
+      margin: 0.5rem 0;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+      animation: flyIn 1.5s ease-out;
+    }
+
+    form {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+      max-width: 600px;
+      margin: auto;
+      animation: flyIn 2s ease-out;
+    }
+    form label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    form button {
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.5rem;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    form button:hover {
+      background: #444;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.8);
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    @keyframes flyIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Chatbot styles */
+    .chatbot-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      font-size: 28px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .chatbot-box {
+      display: none;
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      width: 300px;
+      height: 400px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      overflow: hidden;
+      flex-direction: column;
+    }
+    .chatbot-header {
+      background: #222;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+    }
+    .chatbot-messages {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+      font-size: 14px;
+    }
+    .chatbot-input {
+      display: flex;
+      border-top: 1px solid #ddd;
+    }
+    .chatbot-input input {
+      flex: 1;
+      padding: 8px;
+      border: none;
+    }
+    .chatbot-input button {
+      background: #222;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BRIGHTER MINDS TECHNICAL & VOCATIONAL COLLEGE (BMTVC)</h1>
+    <p>TVETA REGISTERED • Empowering Skills for the Future</p>
+  </header>
+
+  <section>
+    <h2>Courses Offered</h2>
+    <ul>
+      <li>Hospitality & Management</li>
+      <li>Baking Technology</li>
+      <li>Nutrition</li>
+      <li>Barista</li>
+      <li>Computer Training</li>
+      <li>Care Giver</li>
+      <li>Hair & Beauty</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Why Join Us?</h2>
+    <ul>
+      <li>Registered & recognized by the Ministry of Education</li>
+      <li>Accredited by TVET</li>
+      <li>Partnership with NITA</li>
+      <li>Affordable fees with installment plans</li>
+      <li>Well-equipped computer lab & library</li>
+      <li>Qualified & professional trainers</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Admission Form</h2>
+    <form>
+      <label>Full Name:</label>
+      <input type="text" required>
+
+      <label>Email:</label>
+      <input type="email" required>
+
+      <label>Phone:</label>
+      <input type="text" required>
+
+      <label>Course of Interest:</label>
+      <select>
+        <option>Hospitality & Management</option>
+        <option>Baking Technology</option>
+        <option>Nutrition</option>
+        <option>Barista</option>
+        <option>Computer Training</option>
+        <option>Care Giver</option>
+        <option>Hair & Beauty</option>
+      </select>
+
+      <label>Message (Optional):</label>
+      <textarea rows="4"></textarea>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Contact us: brightermindsvocational@gmail.com | +254 726 301 589 / 740 889 709</p>
+    <p>Main Branch: Banana, Kiambu • Branch: Kayole, Nairobi</p>
+  </footer>
+
+  <!-- Chatbot -->
+  <button class="chatbot-btn" onclick="toggleChat()">💬</button>
+  <div class="chatbot-box" id="chatbot">
+    <div class="chatbot-header">BMTVC Assistant</div>
+    <div class="chatbot-messages" id="chatMessages">
+      <p><b>Bot:</b> Hello! 👋 How can I assist you today?</p>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chatInput" placeholder="Type a message...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    function toggleChat() {
+      const chat = document.getElementById("chatbot");
+      chat.style.display = chat.style.display === "flex" ? "none" : "flex";
+      if(chat.style.display === "flex"){ chat.style.display = "flex"; chat.style.flexDirection = "column"; }
+    }
+    function sendMessage() {
+      const input = document.getElementById("chatInput");
+      const messages = document.getElementById("chatMessages");
+      if(input.value.trim() !== "") {
+        const userMsg = document.createElement("p");
+        userMsg.innerHTML = "<b>You:</b> " + input.value;
+        messages.appendChild(userMsg);
+        // simple bot reply
+        const botMsg = document.createElement("p");
+        botMsg.innerHTML = "<b>Bot:</b> Thanks for your message. Our team will contact you soon!";
+        messages.appendChild(botMsg);
+        input.value = "";
+        messages.scrollTop = messages.scrollHeight;
+      }
+    }
+  </script>
+</body>
+</html>
